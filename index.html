@@ -132,7 +132,7 @@
 
     .section {
       position: relative;
-      padding: 88px 24px;
+      padding: 76px 24px;
     }
 
     .section__inner {
@@ -153,7 +153,6 @@
     }
 
     .section__header h2,
-    .statement__copy h2,
     .poster__content h2,
     .why__content h2,
     .contact__copy h2 {
@@ -631,114 +630,6 @@
       animation: marquee 18s linear infinite;
     }
 
-    .statement {
-      padding-top: 48px;
-    }
-
-    .statement__grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(280px, 460px);
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .statement__copy {
-      position: relative;
-      padding: 44px;
-      background:
-        linear-gradient(140deg, rgba(255, 255, 255, 0.05), transparent 44%),
-        var(--panel-strong);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-
-    .statement__copy::before {
-      content: "57";
-      position: absolute;
-      right: 14px;
-      top: -28px;
-      font-family: "Arial Black", "Impact", "Haettenschweiler", "Franklin Gothic Heavy", sans-serif;
-      font-size: clamp(6rem, 16vw, 11rem);
-      line-height: 1;
-      color: rgba(255, 255, 255, 0.03);
-    }
-
-    .statement__copy p {
-      margin: 0;
-      max-width: 40rem;
-      color: var(--muted);
-      font-size: 1.02rem;
-      line-height: 1.82;
-    }
-
-    .statement__facts {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .fact {
-      padding: 18px 16px;
-      background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 18px;
-    }
-
-    .fact span {
-      display: block;
-      margin-bottom: 8px;
-      color: var(--muted);
-      font-size: 0.82rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .fact strong {
-      display: block;
-      font-family: "Arial Black", "Impact", "Haettenschweiler", "Franklin Gothic Heavy", sans-serif;
-      font-size: 1.08rem;
-      text-transform: uppercase;
-      line-height: 1.08;
-    }
-
-    .statement__poster {
-      position: relative;
-      margin: 0;
-      overflow: hidden;
-      border-radius: var(--radius-xl);
-      min-height: 100%;
-      box-shadow: var(--shadow);
-    }
-
-    .statement__poster::after {
-      content: "";
-      position: absolute;
-      inset: auto 0 0 0;
-      height: 44%;
-      background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.76));
-    }
-
-    .statement__poster img {
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .statement__poster figcaption {
-      position: absolute;
-      left: 22px;
-      right: 22px;
-      bottom: 22px;
-      z-index: 1;
-      margin: 0;
-      font-size: 0.92rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--silver);
-    }
-
     .services__grid {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -825,7 +716,7 @@
 
     .service-card--intro {
       grid-column: span 5;
-      min-height: 420px;
+      min-height: 360px;
     }
 
     .service-card--intro::after {
@@ -848,7 +739,7 @@
 
     .service-card--wide {
       grid-column: 1 / -1;
-      min-height: 360px;
+      min-height: 320px;
     }
 
     .service-card--image img,
@@ -899,7 +790,7 @@
     .poster {
       position: relative;
       overflow: hidden;
-      min-height: 640px;
+      min-height: 560px;
       margin: 0 24px;
       border-radius: 40px;
       box-shadow: var(--shadow);
@@ -927,8 +818,8 @@
       z-index: 1;
       width: min(100%, 1240px);
       margin: 0 auto;
-      min-height: 640px;
-      padding: 64px 24px;
+      min-height: 560px;
+      padding: 56px 24px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
@@ -986,7 +877,7 @@
 
     .build-card--mercedes {
       grid-column: span 4;
-      min-height: 520px;
+      min-height: 460px;
     }
 
     .build-card--challenger {
@@ -995,50 +886,6 @@
 
     .build-card--mazda {
       grid-column: span 5;
-    }
-
-    .build-card--text {
-      grid-column: span 12;
-      min-height: 230px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-      gap: 18px;
-      padding: 28px;
-      background:
-        linear-gradient(130deg, rgba(144, 81, 255, 0.14), transparent 28%),
-        rgba(12, 12, 16, 0.9);
-    }
-
-    .build-card--text::after {
-      display: none;
-    }
-
-    .build-card--text .build-card__content {
-      padding: 0;
-      gap: 10px;
-      min-height: auto;
-    }
-
-    .build-card--text aside {
-      padding: 24px;
-      border-radius: 24px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.03);
-      display: grid;
-      align-content: space-between;
-      gap: 16px;
-    }
-
-    .build-card--text strong {
-      display: block;
-      font-family: "Arial Black", "Impact", "Haettenschweiler", "Franklin Gothic Heavy", sans-serif;
-      font-size: 1.06rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .build-card--text .service-card__chip-row {
-      margin-top: auto;
     }
 
     .why__grid {
@@ -1203,8 +1050,8 @@
     }
 
     .contact {
-      padding-top: 48px;
-      padding-bottom: 74px;
+      padding-top: 32px;
+      padding-bottom: 60px;
     }
 
     .contact__wrap {
@@ -1377,10 +1224,8 @@
 
     @media (max-width: 1080px) {
       .hero__layout,
-      .statement__grid,
       .why__grid,
-      .contact__wrap,
-      .build-card--text {
+      .contact__wrap {
         grid-template-columns: 1fr;
       }
 
@@ -1420,11 +1265,11 @@
       }
 
       .poster {
-        min-height: 560px;
+        min-height: 500px;
       }
 
       .poster__content {
-        min-height: 560px;
+        min-height: 500px;
       }
 
       .why__panel {
@@ -1493,10 +1338,6 @@
 
       .hero__stats span {
         display: none;
-      }
-
-      .statement__facts {
-        grid-template-columns: 1fr;
       }
 
       .hero__visual {
@@ -1603,7 +1444,6 @@
         font-size: 0.84rem;
       }
 
-      .statement__copy,
       .service-card__content,
       .contact__copy,
       .why__panel,
@@ -1622,19 +1462,18 @@
       .service-card--wide,
       .build-card--mercedes,
       .build-card--challenger,
-      .build-card--mazda,
-      .build-card--text {
+      .build-card--mazda {
         grid-column: auto;
       }
 
       .poster {
         margin: 0 18px;
-        min-height: 500px;
+        min-height: 420px;
       }
 
       .poster__content {
-        min-height: 500px;
-        padding: 40px 18px;
+        min-height: 420px;
+        padding: 34px 18px;
       }
 
       .process-step {
@@ -1817,58 +1656,13 @@
   </header>
 
   <main>
-    <section class="statement section" id="manifiesto">
-      <div class="section__inner--wide">
-        <div class="statement__grid">
-          <div class="statement__copy reveal">
-            <p class="kicker">Manifiesto</p>
-            <h2>No es para todo el mundo.</h2>
-            <p>
-              Si solo quieres que el coche quede correcto, hay otros sitios. Si quieres que cada
-              línea, cada reflejo y cada parada en un semáforo digan algo, aquí sí tiene sentido.
-              MeraluxGarage trabaja la transformación visual como una pieza editorial: se nota en
-              la elección del color, en el tacto del interior y en cómo remata la luz sobre la
-              carrocería.
-            </p>
-
-            <div class="statement__facts">
-              <div class="fact">
-                <span>Dirección</span>
-                <strong>C/ el Electrodo 66 · Nave 57</strong>
-              </div>
-              <div class="fact">
-                <span>Especialidad</span>
-                <strong>Cambio de color + PPF + detalle</strong>
-              </div>
-              <div class="fact">
-                <span>Tono</span>
-                <strong>Premium, agresivo, limpio</strong>
-              </div>
-            </div>
-          </div>
-
-          <figure class="statement__poster reveal">
-            <img
-              src="assets/collage-not-for-everybody.png"
-              alt="Collage de un coche gris con el mensaje not for everybody"
-              width="525"
-              height="777"
-              loading="lazy"
-            >
-            <figcaption>Redes reales, proyectos reales, cultura real.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="servicios">
       <div class="section__inner">
         <div class="section__header reveal">
-          <p class="kicker">Qué hacemos</p>
-          <h2>Transformación visual con criterio de taller premium.</h2>
+          <p class="kicker">Servicios</p>
+          <h2>Wrap, PPF y detallado premium.</h2>
           <p class="muted">
-            Nada de cajas genéricas. Cada bloque responde a una intención concreta: destacar,
-            proteger, limpiar y elevar el remate final.
+            Tres formas de mejorar presencia, proteger el coche y dejar un acabado a la altura.
           </p>
         </div>
 
@@ -1876,15 +1670,14 @@
           <article class="service-card service-card--intro reveal">
             <div class="service-card__content">
               <div class="service-card__index">01</div>
-              <h3>Cambio de color que parece de fábrica. Pero no lo es.</h3>
+              <h3>Cambio de color con lectura limpia.</h3>
               <p>
-                Elegimos tonos, satinados, mates o acabados con reflejo para que el coche cambie
-                de carácter sin perder lectura de volumen ni limpieza visual.
+                Tonos, satinados o mates para cambiar el coche sin perder volumen ni elegancia.
               </p>
               <ul>
-                <li>Lectura de paneles y cortes con intención</li>
-                <li>Acabado de escaparate, no de parche</li>
-                <li>Propuestas con actitud y proporción</li>
+                <li>Cortes bien leídos</li>
+                <li>Acabado limpio</li>
+                <li>Presencia real</li>
               </ul>
             </div>
           </article>
@@ -1899,8 +1692,8 @@
             >
             <div class="service-card__content">
               <div class="service-card__tag">Cambio de color</div>
-              <h3>Proyectos con luz propia.</h3>
-              <p>Acabados que siguen funcionando de día, de noche y bajo luz dura.</p>
+              <h3>Color que sigue funcionando fuera de la foto.</h3>
+              <p>De día, de noche y bajo luz dura.</p>
             </div>
           </article>
 
@@ -1914,8 +1707,8 @@
             >
             <div class="service-card__content">
               <div class="service-card__tag">Detalle interior y exterior</div>
-              <h3>No es solo lavado.</h3>
-              <p>Tacto, textura, brillo controlado y sensación de coche bien tratado.</p>
+              <h3>Detalle que se ve y se nota.</h3>
+              <p>Textura, limpieza y brillo controlado sin exceso.</p>
             </div>
           </article>
 
@@ -1930,18 +1723,17 @@
             <div class="service-card__content">
               <div>
                 <div class="service-card__index">02</div>
-                <h3>PPF y acabados premium para proteger lo que sí importa.</h3>
+                <h3>PPF para proteger sin matar la presencia.</h3>
               </div>
 
               <div>
                 <p>
-                  Frontal, zonas sensibles o protección más ambiciosa según el uso real del coche.
-                  La idea no es esconderlo bajo plástico: es mantener la presencia a largo plazo.
+                  Proteccion en frontal o zonas clave para mantener el coche fino durante mas tiempo.
                 </p>
                 <div class="service-card__chip-row" style="margin-top: 18px;">
-                  <span class="service-card__chip">PPF de impacto</span>
-                  <span class="service-card__chip">Remate satinado</span>
-                  <span class="service-card__chip">Protección sin ruido visual</span>
+                  <span class="service-card__chip">PPF frontal</span>
+                  <span class="service-card__chip">Zonas sensibles</span>
+                  <span class="service-card__chip">Acabado limpio</span>
                 </div>
               </div>
             </div>
@@ -1960,21 +1752,19 @@
         >
         <div class="poster__content">
           <div class="poster__tag">Proyecto destacado</div>
-          <h2>Un coche bien hecho no pide permiso.</h2>
+          <h2>Proyectos que venden solos.</h2>
           <p>
-            Ese es el punto. Que la luz del taller se refleje limpia. Que el color hable solo.
-            Que la reacción sea inmediata antes incluso de que alguien pregunte quién lo ha hecho.
+            Acabado limpio, color bien elegido y una presencia que se entiende al primer vistazo.
           </p>
         </div>
       </div>
 
       <div class="section__inner">
         <div class="section__header reveal" style="margin-top: 34px;">
-          <p class="kicker">Muro de proyectos</p>
-          <h2>Visuales que parecen pósters. Coches que salen a la calle.</h2>
+          <p class="kicker">Galeria</p>
+          <h2>Proyectos reales, sin humo.</h2>
           <p class="muted">
-            La galería se apoya en composiciones distintas para transmitir lo mismo: presencia,
-            remate y una firma visual reconocible desde las redes.
+            Si alguien llega desde redes, aqui tiene la prueba: luz, acabado y presencia de verdad.
           </p>
         </div>
 
@@ -1989,8 +1779,8 @@
             >
             <figcaption class="build-card__content">
               <div class="build-card__tag">Taller</div>
-              <h3>Acabado satinado con presencia pesada.</h3>
-              <p>Oscuro, limpio y sin ruido. La luz vertical hace el resto.</p>
+              <h3>Satinado serio y limpio.</h3>
+              <p>Presencia fuerte sin ruido visual.</p>
             </figcaption>
           </figure>
 
@@ -2004,8 +1794,8 @@
             >
             <figcaption class="build-card__content">
               <div class="build-card__tag">Exterior</div>
-              <h3>Muscle con lectura limpia.</h3>
-              <p>Color crema, capó contrastado y entrada de taller como marco.</p>
+              <h3>Muscle con buen remate.</h3>
+              <p>Contraste claro y lectura limpia.</p>
             </figcaption>
           </figure>
 
@@ -2019,35 +1809,10 @@
             >
             <figcaption class="build-card__content">
               <div class="build-card__tag">Reflejo</div>
-              <h3>La superficie vende sola cuando está bien ejecutada.</h3>
-              <p>Agua, neón y una carrocería que sigue leyendo con precisión.</p>
+              <h3>Cuando la superficie esta bien hecha, se nota.</h3>
+              <p>Reflejo limpio y carroceria con precision.</p>
             </figcaption>
           </figure>
-
-          <article class="build-card build-card--text reveal">
-            <div class="build-card__content">
-              <p class="kicker">Pensado para Instagram</p>
-              <h3>Una presentación pensada para quien llega desde redes y necesita prueba inmediata.</h3>
-              <p>
-                Por eso conviven cartel, foto de taller, detalle interior y composición editorial.
-                No vende promesas vacías: enseña acabados, atmósfera y personalidad desde el primer
-                vistazo.
-              </p>
-            </div>
-
-            <aside>
-              <strong>Qué se siente aquí</strong>
-              <p>
-                Editorial de motorsport, luces de box, metal húmedo y una entrega final que tiene
-                más de exposición que de taller convencional.
-              </p>
-              <div class="service-card__chip-row">
-                <span class="service-card__chip">Scroll con impacto</span>
-                <span class="service-card__chip">Listo para redes</span>
-                <span class="service-card__chip">Copy en español</span>
-              </div>
-            </aside>
-          </article>
         </div>
       </div>
     </section>
@@ -2056,12 +1821,11 @@
       <div class="section__inner">
         <div class="why__grid">
           <div class="why__content reveal">
-            <p class="kicker">Por qué Meralux</p>
-            <h2>No vendemos brillo. Entregamos presencia.</h2>
+            <p class="kicker">Proceso</p>
+            <h2>Rapido de entender. Dificil de ejecutar bien.</h2>
             <p>
-              El valor no está en hacer algo llamativo porque sí. Está en leer bien el coche,
-              ejecutar con limpieza y entregarlo con ese punto exacto entre cultura custom y
-              acabado premium.
+              Definimos el acabado, trabajamos el detalle y entregamos un coche que sale con mas
+              presencia de la que entro.
             </p>
 
             <div class="process-list">
@@ -2070,8 +1834,7 @@
                 <div>
                   <h3>Lectura del proyecto</h3>
                   <p>
-                    Se decide tono, acabado y nivel de intervención según líneas, llanta, uso real
-                    y el impacto que se quiere conseguir.
+                    Vemos color, acabado y uso real antes de tocar nada.
                   </p>
                 </div>
               </article>
@@ -2081,8 +1844,7 @@
                 <div>
                   <h3>Ejecución con detalle</h3>
                   <p>
-                    Preparación, aplicación y revisión visual para que el acabado funcione en corto,
-                    en foto y bajo luz dura.
+                    Preparacion, aplicacion y revision para que todo quede fino.
                   </p>
                 </div>
               </article>
@@ -2092,8 +1854,7 @@
                 <div>
                   <h3>Entrega que se nota</h3>
                   <p>
-                    El coche sale con presencia. No solo limpio o protegido: sale con una identidad
-                    nueva y coherente de punta a punta.
+                    El coche sale limpio, coherente y con presencia.
                   </p>
                 </div>
               </article>
@@ -2123,7 +1884,7 @@
               </div>
               <div class="why__panel-copy">
                 <p class="kicker">Firma Meralux</p>
-                <p class="why__panel-lead">Cada remate tiene que aguantar la luz, la foto y la calle.</p>
+                <p class="why__panel-lead">Hecho para aguantar la luz, la foto y la calle.</p>
                 <div class="why__quality">
                   <div class="quality-item">
                     <strong>Acabado</strong>
@@ -2150,11 +1911,9 @@
         <div class="contact__wrap reveal">
           <div class="contact__copy">
             <p class="kicker">Contacto</p>
-            <h2>Tu siguiente proyecto empieza aquí.</h2>
+            <h2>Tu siguiente proyecto empieza aqui.</h2>
             <p>
-              Cuéntanos la idea, el color, el nivel de protección o el tipo de remate que buscas.
-              Si quieres bajar del feed a una conversación real, escríbenos por Instagram o abre
-              ruta al taller y ponemos forma al proyecto.
+              Dinos coche, idea y acabado. Te orientamos por Instagram o lo vemos en el taller.
             </p>
             <div class="contact__actions">
               <a
@@ -2188,16 +1947,14 @@
 
           <div class="contact__panel">
             <div class="contact__grid">
-              <div class="contact__label">Visítanos o escríbenos</div>
+              <div class="contact__label">Ven o escribenos</div>
               <address>C/ el Electrodo 66<br>Nave 57 · 28522<br>Rivas Vaciamadrid</address>
               <p>
-                Cambio de color, PPF y detallado premium para coches que quieren presencia real,
-                no un acabado correcto sin más.
+                Cambio de color, PPF y detallado premium con enfoque directo y sin rodeos.
               </p>
               <ul>
-                <li>Instagram oficial para referencias, dudas rápidas y primeras ideas</li>
-                <li>Presupuesto según acabado, nivel de protección y personalidad del proyecto</li>
-                <li>Ubicación clara en Rivas para pasar del mensaje a una visita real</li>
+                <li>Presupuesto segun acabado y nivel de proteccion</li>
+                <li>Ubicacion clara para pasar del mensaje a la visita</li>
               </ul>
             </div>
           </div>
